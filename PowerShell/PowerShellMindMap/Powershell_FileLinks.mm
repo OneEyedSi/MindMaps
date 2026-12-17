@@ -335,14 +335,6 @@
 <font NAME="SansSerif" SIZE="12" BOLD="true"/>
 <edge STYLE="bezier" COLOR="#aedda5" WIDTH="2"/>
 </node>
-<node TEXT="Unit Testing" FOLDED="true" ID="ID_1489929495" CREATED="1429663919464" MODIFIED="1746253530622" LINK="https://www.google.co.nz/search?client=opera&amp;q=powershell+unit+testing&amp;sourceid=opera&amp;ie=UTF-8&amp;oe=UTF-8" COLOR="#ffffff" BACKGROUND_COLOR="#679a67" STYLE="bubble" MAX_WIDTH="30 cm">
-<font NAME="SansSerif" SIZE="12" BOLD="true"/>
-<edge STYLE="bezier" COLOR="#aedda5" WIDTH="2"/>
-<node TEXT="Pester" ID="ID_526202725" CREATED="1429668808154" MODIFIED="1746253530625" COLOR="#ffffff" BACKGROUND_COLOR="#679a67" STYLE="bubble" MAX_WIDTH="30 cm">
-<font NAME="SansSerif" SIZE="12" BOLD="false"/>
-<edge STYLE="bezier" COLOR="#aedda5" WIDTH="2"/>
-</node>
-</node>
 </node>
 <node TEXT="INTRODUCTION" POSITION="top_or_left" ID="ID_1996275281" CREATED="1428312107899" MODIFIED="1746253530632" LINK="Topics/Powershell_Intro.mm" COLOR="#000000" BACKGROUND_COLOR="#fb9a98" STYLE="bubble" MAX_WIDTH="30 cm">
 <font NAME="SansSerif" SIZE="14" BOLD="true"/>
@@ -444,8 +436,8 @@
 <edge STYLE="bezier" COLOR="#fa98ff" WIDTH="2"/>
 </node>
 <node TEXT="PSCustomObjects" ID="ID_1260355442" CREATED="1746252472892" MODIFIED="1746253530752" LINK="Topics/Powershell_Types_CustomObjects.mm" COLOR="#ffffff" BACKGROUND_COLOR="#b863a7" STYLE="bubble" MAX_WIDTH="30 cm">
-<edge STYLE="bezier" COLOR="#fa98ff" WIDTH="2"/>
 <font NAME="SansSerif" SIZE="12" BOLD="true"/>
+<edge STYLE="bezier" COLOR="#fa98ff" WIDTH="2"/>
 </node>
 </node>
 <node TEXT="COLLECTIONS" POSITION="top_or_left" ID="ID_1711760201" CREATED="1427543302769" MODIFIED="1746253530757" LINK="Topics/Powershell_Collections_FileLinks.mm" COLOR="#ffffff" BACKGROUND_COLOR="#ed4497" STYLE="bubble" MAX_WIDTH="30 cm">
@@ -487,12 +479,12 @@
 <edge STYLE="bezier" COLOR="#aedd68" WIDTH="2"/>
 </node>
 <node TEXT="Function Parameters" POSITION="top_or_left" ID="ID_1100125430" CREATED="1746253469756" MODIFIED="1746253530804" LINK="Topics/Powershell_Functions_Parameters_FileLinks.mm" COLOR="#ffffff" BACKGROUND_COLOR="#8aaf3e" STYLE="bubble" MAX_WIDTH="30 cm">
-<edge STYLE="bezier" COLOR="#aedd68" WIDTH="2"/>
 <font NAME="SansSerif" SIZE="12" BOLD="false"/>
+<edge STYLE="bezier" COLOR="#aedd68" WIDTH="2"/>
 </node>
 <node TEXT="Providing Help" POSITION="top_or_left" ID="ID_1283599210" CREATED="1746253490087" MODIFIED="1746253530829" LINK="Topics/Powershell_Functions_Help.mm" COLOR="#ffffff" BACKGROUND_COLOR="#8aaf3e" STYLE="bubble" MAX_WIDTH="30 cm">
-<edge STYLE="bezier" COLOR="#aedd68" WIDTH="2"/>
 <font NAME="SansSerif" SIZE="12" BOLD="false"/>
+<edge STYLE="bezier" COLOR="#aedd68" WIDTH="2"/>
 </node>
 </node>
 <node TEXT="Scripts" POSITION="top_or_left" ID="ID_521674297" CREATED="1427534745223" MODIFIED="1746253530831" LINK="Topics/Powershell_Scripts_FileLinks.mm" COLOR="#ffffff" BACKGROUND_COLOR="#8aaf3e" STYLE="bubble" MAX_WIDTH="30 cm">
